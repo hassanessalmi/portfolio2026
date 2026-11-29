@@ -1,16 +1,98 @@
-# React + Vite
+# Hassan Essalmi — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio of **Hassan Essalmi**, Junior Full-Stack Developer (Computer Science background, BSc in Physics).
 
-Currently, two official plugins are available:
+**Live demo:** https://hassan-essalmi.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About
 
-## React Compiler
+This portfolio presents my profile, skills, education and projects. It is built as a single-page React application and is available in several languages.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I am looking for a developer position in **Morocco**, and I am open to opportunities in **Canada** and **Europe**.
 
-## Expanding the ESLint configuration
+## Tech stack I work with
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Area | Technologies |
+|---|---|
+| Backend | Laravel, PHP, Java, Spring Boot |
+| Frontend | React, Angular, JavaScript, TypeScript |
+| Databases | PostgreSQL, MySQL |
+| Tools | Git, GitHub, REST APIs |
+
+## Technologies used in this portfolio
+
+- [React 19](https://react.dev/) — UI library
+- [Vite 8](https://vite.dev/) — build tool and dev server
+- [Tailwind CSS 4](https://tailwindcss.com/) — styling
+- [React Router 7](https://reactrouter.com/) — routing
+- [Framer Motion](https://www.framer.com/motion/) — animations
+- [i18next](https://www.i18next.com/) + [react-i18next](https://react.i18next.com/) + browser language detector — internationalization
+- [react-scroll](https://github.com/fisshy/react-scroll) — smooth scrolling between sections
+- [ESLint](https://eslint.org/) — linting
+- [Vercel](https://vercel.com/) — hosting
+
+## Features
+
+- Multilingual interface with automatic browser language detection
+- Animated sections and transitions
+- Smooth navigation between sections
+
+## Getting started
+
+### Prerequisites
+
+- Node.js `^20.19.0` or `>=22.12.0` (required by Vite 8)
+- npm
+
+### Installation
+
+```bash
+git clone https://github.com/hassanessalmi/portfolio2026.git
+cd portfolio2026
+npm install
+```
+
+### Run locally
+
+```bash
+npm run dev
+```
+
+The development server starts on [http://localhost:3000](http://localhost:3000).
+
+### Build for production
+
+```bash
+npm run build
+npm run preview
+```
+
+### Lint
+
+```bash
+npm run lint
+```
+
+## Project structure
+
+```text
+portfolio2026/
+├── public/            # Static assets
+├── src/               # Application source code (components, pages, translations)
+├── index.html         # HTML entry point
+├── vite.config.js     # Vite configuration
+└── package.json
+```
+
+## Deployment
+
+The site is deployed on [Vercel](https://vercel.com/). Every push to the production branch triggers a new deployment.
+
+## Contact
+
+- Portfolio: https://hassan-essalmi.vercel.app/
+- GitHub: [@hassanessalmi](https://github.com/hassanessalmi)
+
+## License
+
+hassan essalmi
