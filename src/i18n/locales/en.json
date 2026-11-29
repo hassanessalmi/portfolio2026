@@ -1,0 +1,306 @@
+{
+  "brand": {
+    "initials": "HE"
+  },
+  "language": {
+    "toggle": "Change language"
+  },
+  "theme": {
+    "dark": "Enable dark mode",
+    "light": "Enable light mode"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "cv": "Resume",
+    "certifications": "Certifications",
+    "skills": "Skills"
+  },
+  "images": {
+    "profile_alt": "Portrait of Hassan Essalmi",
+    "work_alt": "Hassan Essalmi at work"
+  },
+  "hero": {
+    "title": "Software Engineer",
+    "subtitle": "Full Stack Developer",
+    "download_cv": "Download Resume",
+    "view_projects": "View Projects"
+  },
+  "about": {
+    "title": "About Me",
+    "description": "I am Hassan Essalmi, a computer engineer specialized in Full Stack development. I build robust web applications with Angular, React, Spring Boot, Laravel, and relational databases.",
+    "career_goal": "Career goal: join an ambitious team, ship reliable products, and grow into a tech lead role.",
+    "soft_skills_title": "Soft Skills",
+    "soft_skills": [
+      "Problem solving",
+      "Team collaboration",
+      "Communication",
+      "Agile methods"
+    ]
+  },
+  "skills": {
+    "title": "Technical Skills",
+    "eyebrow": "Technical expertise",
+    "description": "A focused engineering toolkit organized by domain, with practical depth shown through clear senior-level proficiency labels.",
+    "core_stack": "Core stack",
+    "skill_count": "{{count}} skills",
+    "levels": {
+      "expert": "Expert",
+      "advanced": "Advanced",
+      "intermediate": "Intermediate"
+    },
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "database": "Databases",
+      "devops": "DevOps and Tools"
+    },
+    "items": {
+      "frontend": [
+        { "name": "HTML5/CSS3", "level": 90 },
+        { "name": "Bootstrap 5", "level": 85 },
+        { "name": "Tailwind CSS", "level": 80 },
+        { "name": "Angular 17", "level": 88 },
+        { "name": "React.js", "level": 75 }
+      ],
+      "backend": [
+        { "name": "Java/JEE/Spring Boot", "level": 85 },
+        { "name": "PHP/Laravel", "level": 82 },
+        { "name": "Python", "level": 70 },
+        { "name": "C#/ASP.NET", "level": 65 },
+        { "name": "Node.js", "level": 60 }
+      ],
+      "database": [
+        { "name": "MySQL", "level": 85 },
+        { "name": "PostgreSQL", "level": 80 },
+        { "name": "Oracle", "level": 75 },
+        { "name": "MongoDB", "level": 65 }
+      ],
+      "devops": [
+        { "name": "Git/GitHub", "level": 85 },
+        { "name": "UML/Design", "level": 80 },
+        { "name": "REST APIs", "level": 85 },
+        { "name": "Agile methodology", "level": 75 }
+      ]
+    }
+  },
+  "projects": {
+    "title": "My Projects",
+    "filters": {
+      "all": "All",
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "fullstack": "Full Stack",
+      "ai": "AI/ML"
+    },
+    "view_code": "View Code",
+    "live_demo": "Live Demo",
+    "items": [
+      {
+  "id": 5,
+  "title": "Eid Sheep Marketplace",
+  "description": "A modern web platform for browsing and discovering Eid al-Adha sheep listings in Morocco.",
+  "tech": ["React", "Vite", "Tailwind CSS", "JavaScript", "i18next"],
+  "category": "fullstack",
+  "image": "/images/projects/eid-sheep-marketplace.jpg",
+  "github": null,
+  "live": "https://eid-sheep-marketplace.vercel.app"
+},
+ {
+        "id": 1,
+        "title": "E-commerce price comparator",
+        "description": "A platform that compares prices across multiple e-commerce websites with clear data processing and presentation.",
+        "tech": ["PHP", "HTML5", "CSS3", "Bootstrap"],
+        "category": "fullstack",
+        "image": "/images/projects/comparateur.jpg",
+        "github": "https://github.com/hassanessalmi/comparateur-prix",
+        "live": null
+      },
+      {
+        "id": 2,
+        "title": "Inventory management with facial authentication",
+        "description": "A secure inventory management application using facial recognition, a Spring Boot backend, an Angular frontend, and Python image processing.",
+        "tech": ["Spring Boot", "Angular", "Python", "MySQL"],
+        "category": "fullstack",
+        "image": "/images/projects/gestion-stock.jpg",
+        "github": "https://github.com/hassanessalmi/stock-manager",
+        "live": null
+      },
+      {
+        "id": 3,
+        "title": "Real estate management application",
+        "description": "A complete solution for managing real estate assets with a Laravel backend and an Angular interface.",
+        "tech": ["PHP", "Laravel", "Angular", "PostgreSQL"],
+        "category": "fullstack",
+        "image": "/images/projects/immobilier.jpg",
+        "github": "https://github.com/hassanessalmi/projet_immobilie.git",
+        "live": null
+      },
+      {
+        "id": 4,
+        "title": "Cash register management module",
+        "description": "An integrated module for Houxplore cash register workflows: dynamic product filtering, search, and sales history.",
+        "tech": ["React.js", "Laravel", "MySQL", "Tailwind CSS"],
+        "category": "fullstack",
+        "image": "/images/projects/caisse.jpg",
+        "github": "https://github.com/hassanessalmi/caisse-module",
+        "live": null
+      }
+    ]
+  },
+  "experience": {
+    "items": [
+      {
+        "role": "Full Stack Developer Intern",
+        "company": "Houxplore",
+        "period": "July - November 2025",
+        "description": "Built a cash register management module, product display and filtering, dynamic search, and sales history with React.js and Laravel."
+      },
+      {
+        "role": "Full Stack Developer Intern",
+        "company": "E-ambition",
+        "period": "June - November 2024",
+        "description": "Designed an online project management application with Angular, Java/Spring Boot, and an agile workflow."
+      },
+      {
+        "role": "Freelance Project",
+        "company": "Web Developer",
+        "period": "June 2024",
+        "description": "Created a website with HTML5, Bootstrap 5, and Angular, including Instagram API integration."
+      },
+      {
+        "role": "Web Developer Intern",
+        "company": "SGPO",
+        "period": "May - June 2023",
+        "description": "Designed and developed a real estate management application with PHP/Laravel and Angular."
+      },
+      {
+        "role": "Developer Intern",
+        "company": "Inventory Management Project",
+        "period": "May - June 2022",
+        "description": "Designed an inventory management application with facial authentication, Spring Boot, Angular, and Python."
+      }
+    ]
+  },
+  "education": {
+    "items": [
+      {
+        "degree": "State Engineering Degree in Computer Science",
+        "school": "Higher Institute of Engineering and Business (ISIA), Rabat",
+        "period": "2021 - 2024",
+        "description": "Specialization in software engineering and information systems."
+      },
+      {
+        "degree": "Web Developer Diploma",
+        "school": "Shemsy School, Salé",
+        "period": "2020 - 2021",
+        "description": "Intensive full stack web development training."
+      },
+      {
+        "degree": "Bachelor's Degree in Physics",
+        "school": "Mohammed V University, Rabat",
+        "period": "2016 - 2019",
+        "description": "Scientific background focused on analysis, rigor, and problem solving."
+      },
+      {
+        "degree": "Baccalaureate in Physics",
+        "school": "Wallada High School, Salé",
+        "period": "2015 - 2016",
+        "description": "Scientific secondary education."
+      }
+    ]
+  },
+  "cv": {
+    "title": "Resume",
+    "download": "Download PDF",
+    "experience": "Experience",
+    "education": "Education",
+    "summary": "Download my complete resume in PDF format."
+  },
+  "certifications": {
+    "title": "Certifications",
+    "verify": "Verify",
+    "items": [
+      {
+        "id": 1,
+        "name": "AWS Certified Solutions Architect",
+        "platform": "Amazon Web Services",
+        "date": "2024",
+        "badge": "AWS",
+        "verify_url": "https://aws.amazon.com/verification"
+      },
+      {
+        "id": 2,
+        "name": "Meta Frontend Developer Professional Certificate",
+        "platform": "Coursera",
+        "date": "2023",
+        "badge": "Meta",
+        "verify_url": "https://coursera.org/verify"
+      },
+      {
+        "id": 3,
+        "name": "Machine Learning Specialization",
+        "platform": "DeepLearning.AI",
+        "date": "2024",
+        "badge": "Stanford Online",
+        "verify_url": "https://deeplearning.ai/verify"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "email": "hassanessalmi5@gmail.com",
+    "phone": "+212 673977500",
+    "links": {
+      "github": "https://github.com/hassanessalmi",
+      "linkedin": "https://linkedin.com/in/hassanessalmi"
+    }
+  },
+  "footer": {
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "email": "Email",
+    "copyright": "© 2026 Hassan Essalmi - Built with React and Tailwind CSS"
+  },
+  "chatbot": {
+    "title": "AI Assistant",
+    "open": "Open chatbot",
+    "close": "Close chatbot",
+    "close_icon": "×",
+    "placeholder": "Ask me a question...",
+    "send": "Send",
+    "greeting": "Hello! I am Hassan's AI assistant. Ask me about his skills, projects, or experience.",
+    "fallback": "Sorry, I did not understand. Try asking about skills, projects, resume, contact, or education.",
+    "questions": [
+      {
+        "keywords": ["who are you", "introduction", "tell me about yourself"],
+        "response": "I am Hassan Essalmi, a computer engineer specialized in Full Stack development. I have experience with Angular, Spring Boot, Laravel, and React."
+      },
+      {
+        "keywords": ["skills", "technologies", "what can you do"],
+        "response": "My main skills cover frontend, backend, databases, and tools such as Git, UML, and REST APIs."
+      },
+      {
+        "keywords": ["projects", "work", "portfolio"],
+        "response": "My projects include a price comparator, an inventory management app with facial recognition, a real estate app, and a cash register module."
+      },
+      {
+        "keywords": ["resume", "cv", "experience", "internship"],
+        "response": "My resume details my internships at Houxplore, E-ambition, and SGPO, as well as freelance projects. You can download it in the Resume section."
+      },
+      {
+        "keywords": ["contact", "email", "linkedin", "github", "phone"],
+        "response": "You can reach me by email at hassanessalmi5@gmail.com, by phone at +212 673977500, or through LinkedIn."
+      },
+      {
+        "keywords": ["languages", "french", "english", "arabic"],
+        "response": "I speak Arabic, French, and professional English."
+      },
+      {
+        "keywords": ["education", "degree", "studies"],
+        "response": "I hold a State Engineering degree in Computer Science from ISIA Rabat, plus a web developer diploma and a bachelor's degree in physics."
+      }
+    ]
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "brand": {
+    "initials": "HE"
+  },
+  "language": {
+    "toggle": "Changer la langue"
+  },
+  "theme": {
+    "dark": "Activer le mode sombre",
+    "light": "Activer le mode clair"
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "projects": "Projets",
+    "cv": "CV",
+    "certifications": "Certifications",
+    "skills": "Compétences"
+  },
+  "images": {
+    "profile_alt": "Portrait de Hassan Essalmi",
+    "work_alt": "Hassan Essalmi au travail"
+  },
+  "hero": {
+    "title": "Ingénieur logiciel",
+    "subtitle": "Développeur Full Stack",
+    "download_cv": "Télécharger le CV",
+    "view_projects": "Voir les projets"
+  },
+  "about": {
+    "title": "À propos de moi",
+    "description": "Je suis Hassan Essalmi, ingénieur en informatique spécialisé en développement Full Stack. Je conçois des applications web robustes avec Angular, React, Spring Boot, Laravel et des bases de données relationnelles.",
+    "career_goal": "Objectif professionnel : rejoindre une équipe ambitieuse, livrer des produits fiables et évoluer vers un rôle de tech lead.",
+    "soft_skills_title": "Qualités humaines",
+    "soft_skills": [
+      "Résolution de problèmes",
+      "Collaboration en équipe",
+      "Communication",
+      "Méthodes agiles"
+    ]
+  },
+  "skills": {
+    "title": "Compétences techniques",
+    "eyebrow": "Expertise technique",
+    "description": "Une stack d'ingénierie structurée par domaine, avec des niveaux de maîtrise clairs et professionnels.",
+    "core_stack": "Stack principale",
+    "skill_count": "{{count}} compétences",
+    "levels": {
+      "expert": "Expert",
+      "advanced": "Avancé",
+      "intermediate": "Intermédiaire"
+    },
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "database": "Bases de données",
+      "devops": "DevOps et outils"
+    },
+    "items": {
+      "frontend": [
+        { "name": "HTML5/CSS3", "level": 90 },
+        { "name": "Bootstrap 5", "level": 85 },
+        { "name": "Tailwind CSS", "level": 80 },
+        { "name": "Angular 17", "level": 88 },
+        { "name": "React.js", "level": 88 }
+      ],
+      "backend": [
+        { "name": "Java/JEE/Spring Boot", "level": 85 },
+        { "name": "PHP/Laravel", "level": 82 },
+        { "name": "Python", "level": 70 },
+        { "name": "C#/ASP.NET", "level": 65 },
+        { "name": "Node.js", "level": 60 }
+      ],
+      "database": [
+        { "name": "MySQL", "level": 85 },
+        { "name": "PostgreSQL", "level": 80 },
+        { "name": "Oracle", "level": 75 },
+        { "name": "MongoDB", "level": 65 }
+      ],
+      "devops": [
+        { "name": "Git/GitHub", "level": 85 },
+        { "name": "UML/Conception", "level": 80 },
+        { "name": "API REST", "level": 85 },
+        { "name": "Méthodologie agile", "level": 75 }
+      ]
+    }
+  },
+  "projects": {
+    "title": "Mes projets",
+    "filters": {
+      "all": "Tous",
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "fullstack": "Full Stack",
+      "ai": "IA/ML"
+    },
+    "view_code": "Voir le code",
+    "live_demo": "Démo live",
+    "items": [
+      {
+        "id": 1,
+        "title": "Comparateur de prix e-commerce",
+        "description": "Plateforme de comparaison de prix entre différents sites e-commerce avec traitement et présentation claire des données.",
+        "tech": ["PHP", "HTML5", "CSS3", "Bootstrap"],
+        "category": "fullstack",
+        "image": "/images/projects/comparateur.jpg",
+        "github": "https://github.com/hassanessalmi/comparateur-prix",
+        "live": null},
+      {
+        "id": 2,
+        "title": "Gestion de stock avec authentification faciale",
+        "description": "Application de gestion de stock sécurisée par reconnaissance faciale, avec backend Spring Boot, frontend Angular et traitement d'images en Python.",
+        "tech": ["Spring Boot", "Angular", "Python", "MySQL"],
+        "category": "fullstack",
+        "image": "/images/projects/gestion-stock.jpg",
+        "github": "https://github.com/hassanessalmi/stock-manager",
+        "live": null
+      },
+      {
+        "id": 3,
+        "title": "Application de gestion immobilière",
+        "description": "Solution complète pour gérer des biens immobiliers avec un backend Laravel et une interface Angular.",
+        "tech": ["PHP", "Laravel", "Angular", "PostgreSQL"],
+        "category": "fullstack",
+        "image": "/images/projects/immobilier.jpg",
+        "github": "https://github.com/hassanessalmi/projet_immobilie.git",
+        "live": null
+      },
+      {
+        "id": 4,
+        "title": "Module de gestion de caisse",
+        "description": "Module intégré pour la gestion de caisse chez Houxplore : filtrage dynamique des produits, recherche et historique des ventes.",
+        "tech": ["React.js", "Laravel", "MySQL", "Tailwind CSS"],
+        "category": "fullstack",
+        "image": "/images/projects/caisse.jpg",
+        "github": "https://github.com/hassanessalmi/caisse-module",
+        "live": null
+      },
+      {
+  "id": 5,
+  "title": "Place de marché des moutons de l'Aïd",
+  "description": "Une plateforme web moderne pour parcourir et découvrir des annonces de moutons pour l'Aïd al-Adha au Maroc.",
+  "tech": ["React", "Vite", "Tailwind CSS", "JavaScript", "i18next"],
+  "category": "fullstack",
+  "image": "/images/projects/eid-sheep-marketplace.jpg",
+  "github": null,
+  "live": "https://eid-sheep-marketplace.vercel.app/"
+}
+    ]
+  },
+  "experience": {
+    "items": [
+      {
+        "role": "Stage développeur Full Stack",
+        "company": "Houxplore",
+        "period": "Juillet - novembre 2025",
+        "description": "Développement d'un module de gestion de caisse, affichage et filtrage des produits, barre de recherche dynamique et historique des ventes avec React.js et Laravel."
+      },
+      {
+        "role": "Stage développeur Full Stack",
+        "company": "E-ambition",
+        "period": "Juin - novembre 2024",
+        "description": "Conception d'une application en ligne de gestion de projet avec Angular, Java/Spring Boot et une méthodologie agile."
+      },
+      {
+        "role": "Projet freelance",
+        "company": "Développeur web",
+        "period": "Juin 2024",
+        "description": "Création d'un site web avec HTML5, Bootstrap 5 et Angular, avec intégration de l'API Instagram."
+      },
+      {
+        "role": "Stage développeur web",
+        "company": "SGPO",
+        "period": "Mai - juin 2023",
+        "description": "Conception et développement d'une application de gestion immobilière avec PHP/Laravel et Angular."
+      },
+      {
+        "role": "Stage développeur",
+        "company": "Projet Gestion de Stock",
+        "period": "Mai - juin 2022",
+        "description": "Conception d'une application de gestion de stock avec authentification faciale, Spring Boot, Angular et Python."
+      }
+    ]
+  },
+  "education": {
+    "items": [
+      {
+        "degree": "Diplôme d'ingénieur d'État en informatique",
+        "school": "Institut Supérieur d'Ingénierie et des Affaires (ISIA), Rabat",
+        "period": "2021 - 2024",
+        "description": "Spécialisation en génie logiciel et systèmes d'information."
+      },
+      {
+        "degree": "Diplôme développeur web",
+        "school": "École Shemsy, Salé",
+        "period": "2020 - 2021",
+        "description": "Formation intensive au développement web full stack."
+      },
+      {
+        "degree": "Licence en physique",
+        "school": "Université Mohammed V, Rabat",
+        "period": "2016 - 2019",
+        "description": "Parcours scientifique orienté analyse, rigueur et résolution de problèmes."
+      },
+      {
+        "degree": "Baccalauréat en physique",
+        "school": "Lycée Wallada, Salé",
+        "period": "2015 - 2016",
+        "description": "Formation secondaire scientifique."
+      }
+    ]
+  },
+  "cv": {
+    "title": "CV",
+    "download": "Télécharger le PDF",
+    "experience": "Expérience",
+    "education": "Formation",
+    "summary": "Téléchargez mon CV complet au format PDF."
+  },
+  "certifications": {
+    "title": "Certifications",
+    "verify": "Vérifier",
+    "items": [
+      {
+        "id": 1,
+        "name": "AWS Certified Solutions Architect",
+        "platform": "Amazon Web Services",
+        "date": "2024",
+        "badge": "AWS",
+        "verify_url": "https://aws.amazon.com/verification"
+      },
+      {
+        "id": 2,
+        "name": "Meta Frontend Developer Professional Certificate",
+        "platform": "Coursera",
+        "date": "2023",
+        "badge": "Meta",
+        "verify_url": "https://coursera.org/verify"
+      },
+      {
+        "id": 3,
+        "name": "Machine Learning Specialization",
+        "platform": "DeepLearning.AI",
+        "date": "2024",
+        "badge": "Stanford Online",
+        "verify_url": "https://deeplearning.ai/verify"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "email": "hassanessalmi5@gmail.com",
+    "phone": "+212 673977500",
+    "links": {
+      "github": "https://github.com/hassanessalmi",
+      "linkedin": "https://linkedin.com/in/hassanessalmi"
+    }
+  },
+  "footer": {
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "email": "Email",
+    "copyright": "© 2026 Hassan Essalmi - Construit avec React et Tailwind CSS"
+  },
+  "chatbot": {
+    "title": "Assistant IA",
+    "open": "Ouvrir le chatbot",
+    "close": "Fermer le chatbot",
+    "close_icon": "×",
+    "placeholder": "Posez-moi une question...",
+    "send": "Envoyer",
+    "greeting": "Bonjour ! Je suis l'assistant IA de Hassan. Posez-moi des questions sur ses compétences, projets ou expériences.",
+    "fallback": "Désolé, je n'ai pas compris. Essayez de demander : compétences, projets, CV, contact ou formation.",
+    "questions": [
+      {
+        "keywords": ["qui es-tu", "présentation", "parle de toi"],
+        "response": "Je m'appelle Hassan Essalmi, ingénieur en informatique spécialisé en développement Full Stack. J'ai de l'expérience avec Angular, Spring Boot, Laravel et React."
+      },
+      {
+        "keywords": ["compétences", "technologies", "sais-tu faire"],
+        "response": "Mes compétences principales couvrent le frontend, le backend, les bases de données et les outils comme Git, UML et les API REST."
+      },
+      {
+        "keywords": ["projets", "réalisations", "portfolio"],
+        "response": "Mes projets incluent un comparateur de prix, une application de gestion de stock avec reconnaissance faciale, une application immobilière et un module de caisse."
+      },
+      {
+        "keywords": ["cv", "parcours", "expérience", "stage"],
+        "response": "Mon CV détaille mes stages chez Houxplore, E-ambition et SGPO, ainsi que mes projets freelance. Vous pouvez le télécharger dans la section CV."
+      },
+      {
+        "keywords": ["contact", "email", "linkedin", "github", "téléphone"],
+        "response": "Vous pouvez me contacter par email à hassanessalmi5@gmail.com, par téléphone au +212 673977500 ou via LinkedIn."
+      },
+      {
+        "keywords": ["langues", "français", "anglais", "arabe"],
+        "response": "Je parle arabe, français et anglais professionnel."
+      },
+      {
+        "keywords": ["formation", "diplôme", "études"],
+        "response": "Je suis diplômé ingénieur d'État en informatique de l'ISIA Rabat, avec aussi un diplôme de développeur web et une licence en physique."
+      }
+    ]
+  }
+}
