@@ -17,4 +17,4 @@ const Button = ({ children, onClick, variant = 'primary', className = '' }) => {
     </motion.button>
   );
 };
-export default Button;
+export default Button
